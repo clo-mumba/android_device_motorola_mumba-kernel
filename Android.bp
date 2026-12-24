@@ -1,0 +1,54 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_defaults {
+    name: "mumba_kernel_header_defaults",
+    export_include_dirs: [
+        "kernel-headers",
+        "kernel-headers/audio",
+        "kernel-headers/display",
+    ],
+    vendor_available: true,
+    recovery_available: true,
+}
+
+cc_library_headers {
+    name: "audio_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "generated_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "qti_audio_kernel_uapi",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "qti_display_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "qti_ipa_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "qti_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "qti_nfc_kernel_headers",
+    defaults: ["mumba_kernel_header_defaults"],
+}
+
+cc_library_headers {
+    name: "smmu_proxy_uapi_header",
+    defaults: ["mumba_kernel_header_defaults"],
+}
